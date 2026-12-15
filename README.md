@@ -1,5 +1,5 @@
 # clone_paint
-2026-12-05-20-26-12
+2026-12-15-12-32-05
 
 Clone Paint — Paint program with a familiar interface
 
@@ -58,6 +58,7 @@ Probably works on Windows, too.
 - new feature: multipage formats/rotate pdf
 - custom rotation can use enter as confirm
 - text editor fixes
+- rulers added (view/rulers)
 
 2026-11-03-15-06-14
 - tiff fix, fallback to pillow
