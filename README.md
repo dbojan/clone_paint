@@ -1,5 +1,5 @@
 # clone_paint
-2026-11-03-15-06-14
+2026-12-05-20-26-12
 
 Clone Paint — Paint program with a familiar interface
 
@@ -52,6 +52,12 @@ Avif and Heif are saved lossy.
 Probably works on Windows, too.
 
 ### changes:
+
+2026-12-05-20-26-12
+- custom tabs position (left, top right). selectable on view tab, 'tabs position'
+- new feature: multipage formats/rotate pdf
+- custom rotation can use enter as confirm
+- text editor fixes
 
 2026-11-03-15-06-14
 - tiff fix, fallback to pillow
